@@ -1,0 +1,23 @@
+# Dependências
+node_modules/
+
+# Arquivos de build/produção
+dist/
+build/
+
+# Variáveis de ambiente (nunca suba senhas ou chaves de API)
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Arquivos de sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
